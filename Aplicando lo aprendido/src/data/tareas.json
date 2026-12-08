@@ -1,0 +1,14 @@
+[
+  {
+    "id": "031f3faa-112b-4bab-ba88-ea67616c550e",
+    "title": "tuberculo",
+    "description": "potato",
+    "status": "pendiente",
+    "difficulty": "dificil",
+    "priority": "baja",
+    "createdAt": "2026-12-08T23:55:44.189Z",
+    "dueDate": "2000",
+    "relatedTaskIds": [],
+    "deletedAt": null
+  }
+]
